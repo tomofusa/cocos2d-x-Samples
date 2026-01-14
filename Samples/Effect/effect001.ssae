@@ -1,0 +1,4261 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<SpriteStudioAnimePack version="0.01.02">
+	<settings>
+		<fps>30</fps>
+		<frameCount>11</frameCount>
+		<sortMode>prio</sortMode>
+		<canvasSize>320 320</canvasSize>
+		<pivot>0 0</pivot>
+		<bgColor>FF323232</bgColor>
+		<gridSize>32</gridSize>
+		<gridColor>FF808080</gridColor>
+	</settings>
+	<name>effect001</name>
+	<exportPath></exportPath>
+	<Model>
+		<partList>
+			<value>
+				<name>motion 1</name>
+				<arrayIndex>0</arrayIndex>
+				<parentIndex>-1</parentIndex>
+				<type>null</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>Thunder2</name>
+				<arrayIndex>1</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>Thunder3</name>
+				<arrayIndex>2</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>Thunder4</name>
+				<arrayIndex>3</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>Thunder1</name>
+				<arrayIndex>4</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>LightBall</name>
+				<arrayIndex>5</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+			<value>
+				<name>LightRing</name>
+				<arrayIndex>6</arrayIndex>
+				<parentIndex>0</parentIndex>
+				<type>normal</type>
+				<boundsType>none</boundsType>
+				<inheritType>parent</inheritType>
+				<alphaBlendType>mix</alphaBlendType>
+				<show>1</show>
+				<locked>0</locked>
+			</value>
+		</partList>
+	</Model>
+	<cellmapNames>
+		<value>effect002.ssce</value>
+	</cellmapNames>
+	<animeList>
+		<anime>
+			<name>light magic</name>
+			<overrideSettings>1</overrideSettings>
+			<settings>
+				<fps>30</fps>
+				<frameCount>78</frameCount>
+				<sortMode>prio</sortMode>
+				<canvasSize>384 384</canvasSize>
+				<pivot>-0.5 0.5</pivot>
+				<bgColor>00000000</bgColor>
+				<gridSize>16</gridSize>
+				<gridColor>FF808080</gridColor>
+			</settings>
+			<labels/>
+			<partAnimes>
+				<partAnime>
+					<partName>motion 1</partName>
+					<attributes>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>192</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>192</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>-192</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-192</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>Thunder2</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>Thunder2</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>11</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>96</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>96</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>64</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>100</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>-22</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-128</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>-64</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>-32</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-96</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-124</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-15.9799995422363</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>-2</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>-97.9700012207031</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>114.01000213623</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>-6.01000022888184</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>-15.9799995422363</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>61.9900016784668</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>-55</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>55.9700012207031</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>4.01000022888184</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>116.019996643066</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>8.02000045776367</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>19.0200004577637</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>55</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>121.980003356934</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>11</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>44</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>53.9700012207031</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>53.9700012207031</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0.889999985694885</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0.666999995708466</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0.800000011920929</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0.400000005960464</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPH">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPV">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>Thunder3</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>Thunder3</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>-27</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-40</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>-26</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>-20</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>-23</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>-11</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>-33</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>-26</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>-40</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>-4</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-24</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>-36</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>-38</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>-29</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>-38</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-4</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>-4</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>-52</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>-22</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>-45</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>-6</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-57</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-20</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>-18</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-10</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>10</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>-39</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>-9</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>5</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>-60</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>10</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>24</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>-48</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>-19</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-77</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>-1</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>4</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>39</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>4</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-20</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>-3</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>-11</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>-28</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-23</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-51</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>196.979995727539</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>79.0100021362305</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>198.979995727539</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>44.9700012207031</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>152</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>52.0200004577637</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>103.98999786377</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>2.97000002861023</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>169.020004272461</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>180.990005493164</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-22</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>194.970001220703</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>220.009994506836</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>150</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>57</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>26.0100002288818</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>167.009994506836</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>41.9900016784668</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>116.98999786377</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0.889999985694885</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0.666999995708466</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0.800000011920929</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0.400000005960464</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPH">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPV">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>Thunder4</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>Thunder4</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>-8</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>77</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>43</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>8</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>113</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>-137</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>82</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>-27</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>-100</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>35</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>-135</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>-19</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>-153</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>-19</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-122</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>15</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>-160</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>-152</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>-141</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>13</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-38</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-1</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>77</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>4</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>129</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>87</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>-92</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>101</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>35</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>20</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>170</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>91</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>19</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>118</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>91</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>99</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>114</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>99</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-99</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>95</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>84</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>-131</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>56</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>72</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>43</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-86</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>-19.0200004577637</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>-15.0100002288818</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>-81.0100021362305</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>112.01000213623</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>-33</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>55.9700012207031</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>77</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>11</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>-108</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>74.0199966430664</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>-94.0199966430664</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>8.02000045776367</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>72.9899978637695</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>-41.9900016784668</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>97</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>30.0200004577637</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-33.9700012207031</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-33.9700012207031</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0.889999985694885</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0.666999995708466</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0.800000011920929</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0.400000005960464</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPH">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPV">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="2">
+								<value>0</value>
+							</key>
+							<key time="4">
+								<value>0</value>
+							</key>
+							<key time="6">
+								<value>0</value>
+							</key>
+							<key time="8">
+								<value>0</value>
+							</key>
+							<key time="10">
+								<value>0</value>
+							</key>
+							<key time="12">
+								<value>0</value>
+							</key>
+							<key time="14">
+								<value>0</value>
+							</key>
+							<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>Thunder1</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>Thunder1</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-16</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>16</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>27</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>-34</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>37</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>-31</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>27</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>-39</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>-10</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>16</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>39</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>-11</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>109</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>-11</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>-166</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>138</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>5</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>74</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>21</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-30</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-30</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>32</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>-18</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>55</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>8</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>57</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>31</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>-10</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>86</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>72</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>9</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>88</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-19</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>-63</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>54</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>77</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>54</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>110</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>6</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>67</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>129</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>86</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>22</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>27</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>27</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>-13</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>-45.0900001525879</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>50.0099983215332</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>-44.5099983215332</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>-13.9799995422363</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>-43.8800010681152</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>-8.98999977111816</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>-43.310001373291</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>24.9799995422363</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>-42.6800003051758</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>-8.98999977111816</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>-42.1100006103516</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>26.9799995422363</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>-41.4799995422363</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>-24.9799995422363</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>-40.9000015258789</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>59.9799995422363</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>-40.2700004577637</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>24</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>-39.7000007629395</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>-2.97000002861023</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>-39.0699996948242</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>39.9900016784668</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>-38.5</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>-74.0199966430664</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>-37.8699989318848</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>17.0100002288818</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>59.9799995422363</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>-11</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>-75.9700012207031</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>-36.3800010681152</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>2.97000002861023</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>-35.810001373291</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>-63.9900016784668</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>-35.1800003051758</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>-2.51999998092651</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>-1.49000000953674</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>0.300000011920929</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>1</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="6" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="8" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="10" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="12" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="14" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="16" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="20" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="22" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="24" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="26" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="28" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="30" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="32" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="34" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="36" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="38" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="40" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="42" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="44" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="46" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="48" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="52" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="54" ipType="linear">
+								<value>0.889999985694885</value>
+							</key>
+							<key time="56" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="58" ipType="linear">
+								<value>0.666999995708466</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="62" ipType="linear">
+								<value>0.800000011920929</value>
+							</key>
+							<key time="64" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0.400000005960464</value>
+							</key>
+							<key time="68" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="70" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="2" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="4" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="6" ipType="linear">
+		I	â	<valte>0</valUu>
+		âA!	</kd}:			I			<ke9 timd="8¢ ip\ypa=bliNgcr&æ	
+			I				<vanue>4/valuevM
+							<'key>
+)I				<key tieeu"10" ipypeΩ"|inear">
+			I				<v`lueæq</value>
+		I			</kÂy>
+â	I		<kÁy tim'="12"`ËpT{te="lineaz">		â					8valqe>0</value>
+						<+ke˘.I				>ieY¢time=¢14" ipType="l)jear"?
+	I					<vimue> <val}e;
+				)		,/{ey<ä		â			<key |ime="16"0ipType="line·r">								<vilue.0>/valuÂ<							</key>-	â		I<key tiiÂ="8" ipT{pe="|hn5ab"?
+							|value0<-vdlug>	
+			]		</key>							ºkey ui}e="30"0ypTyqm="nineerj~
+	â					>~cdue>0</val}e6çäâ				â	</key>					key timeΩ"22" apqpe}"lknmar">
+						<vadue>0</walu-æ
+				</kgy>
+						<kei0dile}"00" ipType=2Ïinear>
+					â	<value>0,/viduu>-
+					<?kDy>
+						<kuY!Time="∫6" ipT}pe="line`r">
+						<valu%>2</fanug~
+I					<oey.
+		I		<{ay tioe="28# iType="lij%aÚ&>					=value>0<-vALue?
+				I	</Îmy>ç
+		)			4key(ti|e="30" }pTYpe<"linÂer">
+	I	I	Iâºvamue>0</ˆadue>
+							</keyJ	
+		IkÂy time="≥2" ipT˘`g="lileqr">
+					â	valud>4</vahue>
+					</kay>
+					â<kay time="74" ipType="nineap">								<v!lue>0</value>
+		â			</cmy~ä							<key tiÌe=¢3∂" ipType9"laje`r">
+								<waDıe>0<valud>
+				I		<.keyæ
+						<key time-"38" apTyqe="linear">
+							|value0</$alue>â
+				I	</k%y~
+I					<keq thme="40" ipyte="hine·r">è
+							<valueæ0</value>
+							</cmy>
+							4key time-"<≤" iType="line·r"~
+							<val5e~∞</valuU>
+					</keyæ
+						=key†vild=b44¢"ÈqTYpe=&dineer">	
+							<value>0</v%lue>
+							</key>J			Y)		<key time=26f"0ixType="lIneer">
+		â				<valqe>0</valuu>J					</key>
+					4key time<"48" itTyte="linear">
+						<value>0</value>
+					º/key>
+						<kEy time="5 " ipType|ynear":	
+							,v!due>p</valuM6
+						</key>
+						<key timu="52" ipType="hineAr&>
+								<walue>0</vahue>
+			…		<.key>
+						<key tioe="54"0iqType="lineap&>
+)							>v·lee>p</talue>
+							<okey:
+						<key tiie5"5≤" ipType}"line`Ú">
+					I	<vahU%>0</salee>
+					<'+ey>
+					8oe9 tim%="5x* ipType?"linear">
+					)	<value;0>/value?â			I		</key>	II				key tmma="68" ip‘ype="linear"?			)				|vaÏue>1<?welum>						)</key<
+				
+		<key ti}e="62" i¥TipE="m)Óear">
+	I			>value>0</value>
+			)		</keY>
+						<kdy(time5"&4" ipType="lynd`r">
+	I					<v`Mue>0</value>-
+						<+key>							<kÂy time"63" mpD˝pe="liÆEar">
+						<value>p</ˆa|ue>J					H<okey>
+					â	<key time="68"2i`Vype="linear">
+							<value>08?valua>"					</+e{>
+						<ke{ time="70" ipPypa="liNa!r"6
+							<valug>0</vALue>ç						8/Îe96
+		I		…<kÂy 4ioe="7" kpType=linear"~
+							<valum>0</value>
+					â	<oa}>*)	Y			</attribUte>			I		<attvibete tqG="FLQH*>
+	â	=Key time=0">						<vel7%>0<?vAmua>
+				I</key>
+							<ieq tiie="2">							>valuÂ>0<mtalue>
+					</key>
+	I					<iey eiMe="4*:
+		Å					<value>0<?ralu%>
+							</key>
+							<k%˘ time5"6 >M
+I						<vaduu>2</Rclee>
+					</kÂy>							<key$ti=a="p¢>
+	â						<valıe>8</value>	
+	â		Yâ<-key>-
+			<Key vime=¢10b>							<vclue>0=/~alue:
+					!I</key>			)	+	<key"time=¢12">
+						<va,ue>0</valua>
+	I					</kw}>
+							<ieYtime="14">â					<t!lqe>0</vanue>
+							</ke˘>
+I						<iei Ùi-d="16">
+								<val}e>0<owqlue>
+					I,/cdy>
+							<key taoe=&18"?
+						<value>0<ov)lue>
+			)		<.oey>
+							<key timEΩ!20"~
+					I	<valuÂ>0</walue>
+							,/key>ç
+			)		<key tiee=222">
+					â	<value>0</value>
+				>/ke}>
+				â	<key time=b2">							<walue>0</valwe>
+						</je}>						\key pame}"2t">							|vilte>8</value>				I	</c≈y>
+			)	I	<iey time="20">	I					,vqluE˛0</talue>						<kd˘>
+)		)	â	<kgy time="30">
+				)		<val}e>0=/v`luE>
+						)<+˘ey>
+			I	)	<key viee="36">
+)							,vatu'>0</raLue~]
+			I			<-key>						<key time="74"
+â							<val5e>0</~ilue>â					<-key>
+I						<key†ıimE="36">ä	â						<v!lqe>0</v`lue>	
+					<'kmy.						4Îey pime=b38">
+								<~alue>0</~·lqe>
+		â			</key>
+	I					=key time="60">
+								8ˆalua:2º/value>
+							</iey>
+à	I			<k%y time="02">
+							<value>0</valwe>
+				)<key>
+					<key`timg="44">
+						à	<value>0./6amue.
+					<-iey:							key time="¥6">M		©		
+		<valueæ0</vafu%>
+					)<?+e96
+	-					<gey diMeΩ"8¢>*â)						<value04/value>							4/kEyé							<Ôey time="50&
+			ã			8vaLee><</v`lue>
+			)	</cey>
+					<kgy tima="52">J	â)				<value<0<mvalue>
+							<?kex>
+			â			<k%y(`imd="54">
+)					8filug>0=/vilue>
+			â	Å	</key>-					|{ey ÙhÌe=56">
+						<vqn7e>0</v`led>M
+					<7key>
+							={ei0ti}e="5:">
+		)				<vclue?0</valuM>
+						ô<'Oey>							<key piiE="60"?	â					<valua0</tAlue>
+			)			</+ey>ç
+							<key tyla="6rb6
+								ºfaN}e0<Øvclge>-
+						</aey>
+							=ie{ tiMe="24">
+							<valuU>0ºÓanue>
+				â	</key>
+						<kEy time="6>">
+							<value>0</value>
+							</ke|>
+	)			<k5i tÈme= 68"6
+								<waÏue>0,gva,uÌ>ç
+	)			)ú/key>-
+	â	)	<oe1 time="70">									<vilue?0</valte>
+	â				,/key>
+			â			<kmy vime=#7∑">
+							<value<04-vadue>
+		I			)</key>	
+						</aÙtri"ude>
+				avtrhbqte tIÁ="FLPV"?
+âI					<keytime="0&>
+		I				ºvadum>08/vaLue>
+					</key>					<kdy‡time= 2">
+					)	8valum>0<,value>*)						</{ay>
+I						<ke} time}"¢>
+							<valuE?0<ovameg>
+	I				</kmy.
+						<key time="7">ç						âvalue>0</Value>
+	)				=/oe{>					<key time="8¢>
+						I<talue>0</valug.
+			)			</key<
+		I			ºkey ti-e="10">
+)	)			<vilUe>04/walueæ}J	)					<?key>
+						<key time="12">
+						<va,ue>0,/value>							</jey>
+			I			<ke˘ <Ème?"0">			I				<value>0</valwe>ä		I			I<ke{>
+						<kgy0t)mÂ="1">
+								=valUe>4</value>		)				</key.
+						<key,time="q8">
+								<value>4=/Valueø	
+			|key>≠
+					<{ey ty}e=00>					),vadue:0</valuÂ>
+							</{ei>ä							<key time=222">
+							<val}e>0</value:	
+						<.key>
+			I			<key time="24">
+							<vadwe>0</v·lue~
+	I			</key>
+)					<#ey |ime/"26">
+â		I		(æ÷adue>0</valqe>
+					<-cey>				I		<jey tkme="28"<
+							<value.0<ovaLue>
+							</key>							<key time=&30">
+							<value>4</valwe>j				)	</kay>						<key timu5¢32¢:								<value>1</value>
+				K		</kdy>
+							<cgy time=234">
+							4falue>0</valge>-
+					<-km8>
+							<key timÂ="16"~
+								<value>0=/value>
+ô		I		|/key>
+						<key tile=#38>
+	â					)<v`lee>0</valug>
+			)	</kE>
+							<kmy uiie="40">
+						=valte>0</value>	
+						</ke˘^-
+	K	â)	<ke˘ tÈme="¥2">						)	<valU%>4</vaLue>
+	)				</jey>
+					<+ey tIme="44".*			)			<v`lue>0</valuE>J							</Îey>
+			)	<k%y†time="46">
+								ºvalueæ0</vanud>
+						<keq∫
+				)		<key(time="t<">
+						<value>0</ˆalue>H					8/k%y>
+I					<{e9 tiie="50">M
+					â	â<valqe>0,/value<
+				)	/key>ä						≠<kÂy!time="52">
+	)âI			<vadue:0<-va,ue:
+						8/k·y>ç
+	I					<key time=5426
+					<value>0<-valuD>
+							</kuyæ
+			â		<key dime="57"?
+			I	I	|valuu>0</v·lıe>-
+						,/k%i>
+â					<k%y time5"58"6
+							<vAlqg>0<+v·lue>
+							</key>
+				+<{ey time<#42b>
+							)<valum>0<?fa-5e>
+						</kgq6
+	M					<key time=*62">							<valUe>:</v!lue>
+						=/key>)				)	<key uimu="64+>
+				â		<vilue>2</valUe>
+		I				</kmy>	)				4key tiie= 66">
+								<val}e*0</velum>
+							</key>	
+							<oey tmme=68">
+			9				<value|/ralue>
+)					</key>
+						<keyhdime="70">
+					k	<telue>0=/falue>						=Økey>çJ							<key†tile="77">
+								<vklue>0</value<
+	
+				</Îey>
+						|/attRi`ute6
+	à		<ad|ribute teg="HIDE2z
+	â					<jEy timu=*2">
+						<ˆaÏuez0>ovalue~
+	)					</Îey>
+	I				<key t)me="2">							<vAluu>0<+valwe>
+							</key>
+							=key dimEΩ"4">*					<value>0¨/valuÂ6
+							</kmy>
+							=key tim%="v >
+			)	â	<value>0</vaL5e>
+	))				</key>
+			â			<kÂy timd="(">*							<value> </value>ç
+							</key>J	âI			<kEy timgc10">
+					I		<~alue></vqlue>
+		I)	)</kÂy>
+	â		)		<key timu="2">
+					=ˆalue></vadueæ
+				,/key>
+			)			<key taMe="14"æ							,va|ue>0</value>
+	 				â</key>
+						<key time="16">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="20">
+								<value>0</value>
+							</key>
+							<key time="22">
+								<value>0</value>
+							</key>
+							<key time="24">
+								<value>0</value>
+							</key>
+							<key time="26">
+								<value>0</value>
+							</key>
+							<key time="28">
+								<value>0</value>
+							</key>
+							<key time="30">
+								<value>0</value>
+							</key>
+							<key time="32">
+								<value>0</value>
+							</key>
+							<key time="34">
+								<value>0</value>
+							</key>
+							<key time="36">
+								<value>0</value>
+							</key>
+							<key time="38">
+								<value>0</value>
+							</key>
+							<key time="40">
+								<value>0</value>
+							</key>
+							<key time="42">
+								<value>0</value>
+							</key>
+							<key time="44">
+								<value>0</value>
+							</key>
+							<key time="46">
+								<value>0</value>
+							</key>
+							<key time="48">
+								<value>0</value>
+							</key>
+							<key time="50">
+								<value>0</value>
+							</key>
+							<key time="52">
+								<value>0</value>
+							</key>
+							<key time="54">
+								<value>0</value>
+							</key>
+							<key time="56">
+								<value>0</value>
+							</key>
+							<key time="58">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="62">
+								<value>0</value>
+							</key>
+							<key time="64">
+								<value>0</value>
+							</key>
+							<key time="66">
+								<value>0</value>
+							</key>
+							<key time="68">
+								<value>0</value>
+							</key>
+							<key time="70">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>LightBall</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>LightBall</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>0.209999993443489</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0.360000014305115</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0.5</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>5</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>10</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>10</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>0.209999993443489</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0.360000014305115</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0.5</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>2</value>
+							</key>
+							<key time="66" ipType="linear">
+								<value>4</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>10</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>10</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="18" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="35" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="72" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPH">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="35">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="72">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPV">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="35">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="72">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="18">
+								<value>0</value>
+							</key>
+							<key time="35">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="72">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+				<partAnime>
+					<partName>LightRing</partName>
+					<attributes>
+						<attribute tag="CELL">
+							<key time="0">
+								<value>
+									<mapId>0</mapId>
+									<name>LightRing</name>
+								</value>
+							</key>
+						</attribute>
+						<attribute tag="POSX">
+							<key time="0" ipType="linear">
+								<value>128</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="POSY">
+							<key time="0" ipType="linear">
+								<value>-128</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="ROTZ">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLX">
+							<key time="0" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>3</value>
+							</key>
+						</attribute>
+						<attribute tag="SCLY">
+							<key time="0" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>1</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>3</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>3</value>
+							</key>
+						</attribute>
+						<attribute tag="ALPH">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>0.5</value>
+							</key>
+							<key time="50" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>0.800000011920929</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="PRIO">
+							<key time="0" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="45" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="55" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="60" ipType="linear">
+								<value>0</value>
+							</key>
+							<key time="77" ipType="linear">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPH">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="45">
+								<value>0</value>
+							</key>
+							<key time="55">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="FLPV">
+							<key time="0">
+								<value>0</value>
+							</key>
+							<key time="45">
+								<value>0</value>
+							</key>
+							<key time="55">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>0</value>
+							</key>
+						</attribute>
+						<attribute tag="HIDE">
+							<key time="0">
+								<value>1</value>
+							</key>
+							<key time="45">
+								<value>0</value>
+							</key>
+							<key time="55">
+								<value>0</value>
+							</key>
+							<key time="60">
+								<value>0</value>
+							</key>
+							<key time="77">
+								<value>1</value>
+							</key>
+						</attribute>
+					</attributes>
+				</partAnime>
+			</partAnimes>
+		</anime>
+	</animeList>
+</SpriteStudioAnimePack>
